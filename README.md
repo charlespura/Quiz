@@ -67,3 +67,7 @@ Includes keyboard-operable controls, visible focus states, a skip link, a native
 
 - [Vite static deployment](https://vite.dev/guide/static-deploy)
 - [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
