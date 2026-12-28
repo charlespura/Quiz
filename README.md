@@ -70,4 +70,4 @@ Includes keyboard-operable controls, visible focus states, a skip link, a native
 
 ---
 
-Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
+Built by [Charles Pura](https://charlespura.vercel.app) · [GitHub](https://github.com/charlespura)
